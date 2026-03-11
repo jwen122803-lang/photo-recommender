@@ -1,0 +1,415 @@
+/* 摄影推荐页面样式 */
+:root {
+    --primary: #2563eb;
+    --primary-light: #3b82f6;
+    --secondary: #f59e0b;
+    --bg: #f8fafc;
+    --card-bg: #ffffff;
+    --text: #1e293b;
+    --text-light: #64748b;
+    --border: #e2e8f0;
+    --shadow: 0 1px 3px rgba(0,0,0,0.1);
+    --radius: 12px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* 头部 */
+.header {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.location-selector {
+    margin-bottom: 16px;
+}
+
+.location-selector select {
+    padding: 8px 16px;
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    background: var(--card-bg);
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.date-info h1 {
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.lunar {
+    color: var(--text-light);
+    font-size: 14px;
+}
+
+/* 天气卡片 */
+.weather-card {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 24px;
+    border-radius: var(--radius);
+    margin-bottom: 20px;
+}
+
+.weather-main {
+    display: flex;
+    align-items: baseline;
+    margin-bottom: 16px;
+}
+
+.temp {
+    font-size: 48px;
+    font-weight: 300;
+}
+
+.weather-desc {
+    margin-left: 12px;
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+.weather-details {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+.detail {
+    text-align: center;
+}
+
+.detail .label {
+    display: block;
+    font-size: 12px;
+    opacity: 0.8;
+    margin-bottom: 4px;
+}
+
+.detail .value {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* 黄金时刻 */
+.golden-hours {
+    background: var(--card-bg);
+    padding: 20px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    margin-bottom: 20px;
+}
+
+.golden-hours h2 {
+    font-size: 18px;
+    margin-bottom: 16px;
+}
+
+.time-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.time-item {
+    padding: 16px;
+    background: var(--bg);
+    border-radius: 8px;
+    text-align: center;
+}
+
+.time-item.highlight {
+    background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%);
+    color: white;
+}
+
+.time-label {
+    display: block;
+    font-size: 12px;
+    opacity: 0.7;
+    margin-bottom: 4px;
+}
+
+.time-value {
+    display: block;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.time-note {
+    display: block;
+    font-size: 11px;
+    margin-top: 4px;
+    opacity: 0.9;
+}
+
+/* 主推荐 */
+.main-recommendation {
+    background: var(--card-bg);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+.rec-header {
+    background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+    color: white;
+    padding: 24px;
+}
+
+.rec-tag {
+    display: inline-block;
+    background: rgba(255,255,255,0.2);
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+
+.rec-header h2 {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.style-tag {
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+.rec-reason {
+    padding: 16px 24px;
+    background: #f0f9ff;
+    border-left: 4px solid var(--primary);
+}
+
+.rec-reason p {
+    font-size: 14px;
+    color: var(--text-light);
+}
+
+/* 地点卡片 */
+.spot-card {
+    padding: 20px 24px;
+    border-bottom: 1px solid var(--border);
+}
+
+.spot-card h3 {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.spot-card p {
+    color: var(--text-light);
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.spot-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.tag {
+    background: var(--bg);
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    color: var(--text-light);
+}
+
+.spot-tips {
+    font-size: 13px;
+    color: var(--secondary);
+}
+
+/* 分镜脚本 */
+.storyboard {
+    padding: 20px 24px;
+    border-bottom: 1px solid var(--border);
+}
+
+.storyboard h3 {
+    font-size: 16px;
+    margin-bottom: 16px;
+}
+
+.storyboard-table {
+    width: 100%;
+    font-size: 13px;
+    border-collapse: collapse;
+}
+
+.storyboard-table th,
+.storyboard-table td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+}
+
+.storyboard-table th {
+    background: var(--bg);
+    font-weight: 500;
+}
+
+/* 设备建议 */
+.equipment {
+    padding: 20px 24px;
+}
+
+.equipment h3 {
+    font-size: 16px;
+    margin-bottom: 16px;
+}
+
+.eq-section {
+    margin-bottom: 20px;
+}
+
+.eq-section h4 {
+    font-size: 14px;
+    color: var(--text-light);
+    margin-bottom: 12px;
+}
+
+.eq-params {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+.param {
+    background: var(--bg);
+    padding: 12px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.param-label {
+    display: block;
+    font-size: 12px;
+    color: var(--text-light);
+    margin-bottom: 4px;
+}
+
+.param-value {
+    display: block;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.video-tips {
+    margin-top: 12px;
+    padding-left: 20px;
+    font-size: 13px;
+    color: var(--text-light);
+}
+
+.video-tips li {
+    margin-bottom: 6px;
+}
+
+/* 备选方案 */
+.alternatives {
+    margin-bottom: 20px;
+}
+
+.alternatives h2 {
+    font-size: 18px;
+    margin-bottom: 16px;
+}
+
+.alt-card {
+    display: flex;
+    background: var(--card-bg);
+    padding: 16px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    margin-bottom: 12px;
+}
+
+.alt-number {
+    width: 32px;
+    height: 32px;
+    background: var(--bg);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    margin-right: 16px;
+    flex-shrink: 0;
+}
+
+.alt-content h4 {
+    font-size: 15px;
+    margin-bottom: 4px;
+}
+
+.alt-style {
+    display: inline-block;
+    background: #ecfdf5;
+    color: #059669;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    margin-bottom: 8px;
+}
+
+.alt-content p {
+    font-size: 13px;
+    color: var(--text-light);
+}
+
+/* 页脚 */
+.footer {
+    text-align: center;
+    padding: 24px;
+    color: var(--text-light);
+    font-size: 13px;
+}
+
+.footer-note {
+    margin-top: 8px;
+    opacity: 0.7;
+}
+
+/* 响应式 */
+@media (max-width: 480px) {
+    .container {
+        padding: 12px;
+    }
+    
+    .weather-details {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .time-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .eq-params {
+        grid-template-columns: 1fr;
+    }
+}
